@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Font Preview — Cérka Braids</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;600&family=Josefin+Sans:wght@400;600;700&family=Nunito:wght@400;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #EEEAE6;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .label {
+      font-family: monospace;
+      font-size: 11px;
+      background: #1A1A1A;
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 20px;
+      display: inline-block;
+      margin-bottom: 16px;
+      letter-spacing: 0.1em;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 24px;
+      padding: 36px;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.07);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #E6007E;
+      color: #fff;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    /* === A — Cormorant + Poppins === */
+    .a-h1 { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 64px; color: #1A1A1A; line-height: 1; margin-bottom: 8px; }
+    .a-h1 span { color: #E6007E; }
+    .a-h2 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 28px; color: #1A1A1A; margin-bottom: 12px; }
+    .a-body { font-family: 'Poppins', sans-serif; font-size: 15px; color: #1A1A1A; opacity: 0.65; line-height: 1.7; margin-bottom: 20px; }
+    .a-btn { font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 13px; background: #E6007E; color: #fff; border: none; padding: 12px 28px; border-radius: 40px; cursor: pointer; letter-spacing: 0.05em; }
+    .a-tag { font-family: 'Poppins', sans-serif; font-size: 11px; font-weight: 600; color: #E6007E; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 10px; display: block; }
+
+    /* === B — Josefin Sans + Nunito === */
+    .b-h1 { font-family: 'Josefin Sans', sans-serif; font-weight: 700; font-size: 62px; color: #1A1A1A; line-height: 1; margin-bottom: 8px; letter-spacing: -0.01em; }
+    .b-h1 span { color: #E6007E; }
+    .b-h2 { font-family: 'Josefin Sans', sans-serif; font-weight: 600; font-size: 26px; color: #1A1A1A; margin-bottom: 12px; letter-spacing: 0.02em; }
+    .b-body { font-family: 'Nunito', sans-serif; font-size: 15px; color: #1A1A1A; opacity: 0.65; line-height: 1.7; margin-bottom: 20px; }
+    .b-btn { font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 14px; background: #E6007E; color: #fff; border: none; padding: 12px 28px; border-radius: 40px; cursor: pointer; }
+    .b-tag { font-family: 'Josefin Sans', sans-serif; font-size: 11px; font-weight: 600; color: #E6007E; letter-spacing: 0.25em; text-transform: uppercase; margin-bottom: 10px; display: block; }
+
+    /* === C — Fraunces + Quicksand === */
+    .c-h1 { font-family: 'Fraunces', serif; font-weight: 700; font-size: 64px; color: #1A1A1A; line-height: 1; margin-bottom: 8px; }
+    .c-h1 span { color: #E6007E; }
+    .c-h2 { font-family: 'Fraunces', serif; font-weight: 700; font-size: 26px; color: #1A1A1A; margin-bottom: 12px; }
+    .c-body { font-family: 'Quicksand', sans-serif; font-size: 15px; color: #1A1A1A; opacity: 0.65; line-height: 1.7; margin-bottom: 20px; }
+    .c-btn { font-family: 'Quicksand', sans-serif; font-weight: 700; font-size: 14px; background: #E6007E; color: #fff; border: none; padding: 12px 28px; border-radius: 40px; cursor: pointer; }
+    .c-tag { font-family: 'Quicksand', sans-serif; font-size: 11px; font-weight: 700; color: #E6007E; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 10px; display: block; }
+
+    .divider { height: 1px; background: #1A1A1A10; margin: 20px 0; }
+    .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+    .price-pill { background: #EEEAE6; border-radius: 12px; padding: 10px 18px; }
+  </style>
+</head>
+<body>
+
+  <!-- A -->
+  <div>
+    <div class="label">A — Cormorant Garamond + Poppins &nbsp;·&nbsp; Elegantní Barbie</div>
+    <div class="card">
+      <span class="a-tag">Uherské Hradiště ✦ od 2024</span>
+      <div class="a-h1">Cérka<br><span>Braids</span></div>
+      <div class="divider"></div>
+      <div class="a-h2">Pletení copánků</div>
+      <p class="a-body">Pro festivalové holky, malé princezny a všechny, co chtějí vyniknout. Box braids, kanekalon, jumbo — tvůj styl, tvoje pravidla.</p>
+      <div class="row">
+        <button class="a-btn">Chci copánky ✦</button>
+        <div class="price-pill"><span style="font-family:'Cormorant Garamond';font-size:20px;font-weight:700;color:#E6007E;">od 800 Kč</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- B -->
+  <div>
+    <div class="label">B — Josefin Sans + Nunito &nbsp;·&nbsp; Soft Streetwear</div>
+    <div class="card">
+      <span class="b-tag">Uherské Hradiště ✦ od 2024</span>
+      <div class="b-h1">Cérka<br><span>Braids</span></div>
+      <div class="divider"></div>
+      <div class="b-h2">Pletení copánků</div>
+      <p class="b-body">Pro festivalové holky, malé princezny a všechny, co chtějí vyniknout. Box braids, kanekalon, jumbo — tvůj styl, tvoje pravidla.</p>
+      <div class="row">
+        <button class="b-btn">Chci copánky ✦</button>
+        <div class="price-pill"><span style="font-family:'Josefin Sans';font-size:18px;font-weight:700;color:#E6007E;">od 800 Kč</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- C -->
+  <div>
+    <div class="label">C — Fraunces + Quicksand &nbsp;·&nbsp; Y2K / Pop</div>
+    <div class="card">
+      <span class="c-tag">Uherské Hradiště ✦ od 2024</span>
+      <div class="c-h1">Cérka<br><span>Braids</span></div>
+      <div class="divider"></div>
+      <div class="c-h2">Pletení copánků</div>
+      <p class="c-body">Pro festivalové holky, malé princezny a všechny, co chtějí vyniknout. Box braids, kanekalon, jumbo — tvůj styl, tvoje pravidla.</p>
+      <div class="row">
+        <button class="c-btn">Chci copánky ✦</button>
+        <div class="price-pill"><span style="font-family:'Fraunces';font-size:22px;font-weight:700;color:#E6007E;">od 800 Kč</span></div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
